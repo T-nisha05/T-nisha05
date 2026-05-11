@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Tanisha 👋
 
-<!--
-**T-nisha05/T-nisha05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 BTech CSE Student  
+🚀 GSSoC 2026 Contributor  
+🌱 Learning Open Source & React  
+🛠 Building AI-powered web applications  
 
-Here are some ideas to get you started:
+## Featured Projects
+- AI Resume Builder
+- AI Component Generator
+- AI Code Reviewer
+- Internship Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+HTML • CSS • JavaScript • React • Git • GitHub
+
+## Currently Learning
+- Open Source Contribution
+- React
+- Git Workflow
