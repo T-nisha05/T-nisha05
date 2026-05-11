@@ -8,11 +8,10 @@
 ## Featured Projects
 - AI Resume Builder
 - AI Component Generator
-- AI Code Reviewer
 - Internship Analytics
 
 ## Tech Stack
-HTML • CSS • JavaScript • React • Git • GitHub
+HTML • CSS • JavaScript • React • Git • GitHub • Next.js • Node.js
 
 ## Currently Learning
 - Open Source Contribution
